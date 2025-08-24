@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.log
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Output and results
+output.*
+runs/
+results/
+*.jpg
+*.png
+*.json
+
+# IDE files
+.vscode/
+.idea/
+
+# Model weights (optional: keep if you want to share)
+# models/

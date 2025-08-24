@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../train/images
+test: ../train/images
+
+nc: 11
+names: ['Bet Size', 'Betting Button', 'Card', 'Chip Stack', 'Community Cards', 'Dealer Button', 'Player', 'Player Name', 'Pot Size Prior Rounds', 'Pre-select Bet', 'Total Pot']
+
+roboflow:
+  workspace: poker-table
+  project: my-first-project-qxp7l
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/poker-table/my-first-project-qxp7l/dataset/2
